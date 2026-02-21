@@ -1,0 +1,73 @@
+:root {
+    --bg: #ffffff;
+    --text: #111111;
+    --muted: #555555;
+    --card: #f3f3f3;
+    --border: #e5e5e5;
+    --link: #0b57d0;
+}
+
+html.dark {
+    --bg: #1a1a2e;
+    --text: #e0e0e0;
+    --muted: #a0a0a0;
+    --card: #16213e;
+    --border: #2a2a4a;
+    --link: #7eb8ff;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+
+a {
+    color: var(--link);
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 20px;
+}
+
+.card {
+    margin-top: 16px;
+    padding: 16px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: background 0.3s, border-color 0.3s;
+}
+
+#themeToggle {
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--text);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+#themeToggle:hover,
+#themeToggle:focus-visible {
+    background: var(--border);
+}
+
+#themeToggle:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+}

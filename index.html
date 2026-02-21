@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Week 5 Dark Mode</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+        // Runs before paint — prevents flash of wrong theme
+        try {
+            const saved = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.classList.add('dark');
+            }
+        } catch (e) {}
+    </script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="topbar">
+        <h1>Week 5 Browser Based AI Project</h1>
+        <button id="themeToggle" type="button" aria-pressed="false">
+            Dark mode
+        </button>
+    </header>
+
+    <main class="container">
+        <p>This is my micro-iteration feature build.</p>
+
+        <section class="card">
+            <h2>Card Example</h2>
+            <p>Dark mode should change background, text, and card colors.</p>
+            <a href="#">Sample link</a>
+        </section>
+    </main>
+</body>
+
+</html>
